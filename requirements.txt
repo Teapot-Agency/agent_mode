@@ -1,0 +1,16 @@
+# OpenAI Agents SDK and related packages
+openai-agents>=0.1.0
+openai>=1.0.0
+
+# Web automation and screenshot capture
+playwright>=1.40.0
+
+# Environment and configuration management
+python-dotenv>=1.0.0
+
+# Type hints and development
+typing-extensions>=4.8.0
+
+# Testing (optional)
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
